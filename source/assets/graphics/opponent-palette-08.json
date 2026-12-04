@@ -1,0 +1,22 @@
+{
+  "kind": "snes-palette-bgr555",
+  "previewImage": "previews/opponent-palette-08.png",
+  "colors": [
+    {"red":17,"green":26,"blue":22,"unusedHighBit":0},
+    {"red":0,"green":0,"blue":0,"unusedHighBit":0},
+    {"red":23,"green":27,"blue":31,"unusedHighBit":0},
+    {"red":7,"green":16,"blue":20,"unusedHighBit":0},
+    {"red":8,"green":17,"blue":21,"unusedHighBit":0},
+    {"red":10,"green":11,"blue":11,"unusedHighBit":0},
+    {"red":31,"green":31,"blue":21,"unusedHighBit":0},
+    {"red":31,"green":27,"blue":25,"unusedHighBit":0},
+    {"red":31,"green":31,"blue":21,"unusedHighBit":0},
+    {"red":31,"green":21,"blue":19,"unusedHighBit":0},
+    {"red":21,"green":10,"blue":8,"unusedHighBit":0},
+    {"red":22,"green":11,"blue":9,"unusedHighBit":0},
+    {"red":11,"green":5,"blue":4,"unusedHighBit":0},
+    {"red":27,"green":14,"blue":12,"unusedHighBit":0},
+    {"red":30,"green":6,"blue":6,"unusedHighBit":0},
+    {"red":31,"green":31,"blue":31,"unusedHighBit":0}
+  ]
+}

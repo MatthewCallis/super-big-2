@@ -1,0 +1,18 @@
+{
+  "architecture": "snes.65816",
+  "entryPoints": [
+    "main.asm"
+  ],
+  "includePaths": [
+    "./"
+  ],
+  "plugins": [
+    {
+      "module": "@uttori/asm-plugin-snes",
+      "options": {
+        "checksumEnabled": false
+      }
+    }
+  ],
+  "target": "snes.sfc"
+}

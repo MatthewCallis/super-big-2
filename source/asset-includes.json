@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "start": 34048,
+      "end": 34560,
+      "directive": "includeAsset(\"../assets/graphics/card-table-base-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 34565,
+      "end": 42501,
+      "directive": "includeAsset(\"../assets/graphics/card-face-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 42506,
+      "end": 48138,
+      "directive": "includeAsset(\"../assets/graphics/card-table-ui-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 64336,
+      "end": 64592,
+      "directive": "includeAsset(\"../assets/graphics/card-table-variant-palettes.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 70789,
+      "end": 87173,
+      "directive": "includeAsset(\"../assets/graphics/card-table-obj-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 92287,
+      "end": 94097,
+      "directive": "includeAsset(\"../assets/graphics/card-table-obj-variant-6.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 131072,
+      "end": 131328,
+      "directive": "includeAsset(\"../assets/graphics/game-over-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 131333,
+      "end": 133317,
+      "directive": "includeAsset(\"../assets/graphics/game-over-bg2-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 133322,
+      "end": 135242,
+      "directive": "includeAsset(\"../assets/graphics/game-over-bg1-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 135242,
+      "end": 148068,
+      "directive": "includeAsset(\"../assets/graphics/game-over-main-tiles.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 148068,
+      "end": 150213,
+      "directive": "includeAsset(\"../assets/graphics/game-over-animation-01.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 150213,
+      "end": 152841,
+      "directive": "includeAsset(\"../assets/graphics/game-over-animation-02.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 152841,
+      "end": 156889,
+      "directive": "includeAsset(\"../assets/graphics/game-over-animation-03.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 156889,
+      "end": 158710,
+      "directive": "includeAsset(\"../assets/graphics/unindexed-card-table-obj.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 158710,
+      "end": 160399,
+      "directive": "includeAsset(\"../assets/graphics/card-table-obj-variant-0.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 160399,
+      "end": 162179,
+      "directive": "includeAsset(\"../assets/graphics/card-table-obj-variant-1.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 162179,
+      "end": 163780,
+      "directive": "includeAsset(\"../assets/graphics/card-table-obj-variant-2.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 163840,
+      "end": 168738,
+      "directive": "includeAsset(\"../assets/graphics/game-over-animation-04.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 168738,
+      "end": 173593,
+      "directive": "includeAsset(\"../assets/graphics/game-over-animation-05.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 173593,
+      "end": 176148,
+      "directive": "includeAsset(\"../assets/graphics/game-over-animation-06.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 176148,
+      "end": 180860,
+      "directive": "includeAsset(\"../assets/graphics/game-over-animation-07.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 180860,
+      "end": 185976,
+      "directive": "includeAsset(\"../assets/graphics/game-over-animation-08.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 196608,
+      "end": 197299,
+      "directive": "includeAsset(\"../assets/graphics/magic-menu-bg2-map.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 197304,
+      "end": 201400,
+      "directive": "includeAsset(\"../assets/graphics/magic-menu-bg1-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 201400,
+      "end": 201656,
+      "directive": "includeAsset(\"../assets/graphics/magic-menu-reveal-1.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 201656,
+      "end": 201912,
+      "directive": "includeAsset(\"../assets/graphics/magic-menu-reveal-2.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 201912,
+      "end": 202168,
+      "directive": "includeAsset(\"../assets/graphics/magic-menu-reveal-3.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 202168,
+      "end": 202336,
+      "directive": "includeAsset(\"../assets/graphics/unindexed-magic-menu-border.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 202336,
+      "end": 202848,
+      "directive": "includeAsset(\"../assets/graphics/magic-menu-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 202848,
+      "end": 227488,
+      "directive": "includeAsset(\"../assets/graphics/magic-menu-tiles.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 229376,
+      "end": 229888,
+      "directive": "includeAsset(\"../assets/graphics/intro-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 229888,
+      "end": 230082,
+      "directive": "includeAsset(\"../assets/graphics/intro-card-map-08.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 230082,
+      "end": 230260,
+      "directive": "includeAsset(\"../assets/graphics/intro-card-map-01.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 230260,
+      "end": 230468,
+      "directive": "includeAsset(\"../assets/graphics/intro-card-map-02.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 230468,
+      "end": 230731,
+      "directive": "includeAsset(\"../assets/graphics/intro-card-map-03.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 230731,
+      "end": 231009,
+      "directive": "includeAsset(\"../assets/graphics/intro-card-map-04.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 231009,
+      "end": 231229,
+      "directive": "includeAsset(\"../assets/graphics/intro-card-map-05.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 231229,
+      "end": 231453,
+      "directive": "includeAsset(\"../assets/graphics/intro-card-map-06.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 231453,
+      "end": 231738,
+      "directive": "includeAsset(\"../assets/graphics/intro-card-map-07.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 231743,
+      "end": 233791,
+      "directive": "includeAsset(\"../assets/graphics/intro-bg2-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 233796,
+      "end": 235780,
+      "directive": "includeAsset(\"../assets/graphics/intro-bg1-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 235785,
+      "end": 236425,
+      "directive": "includeAsset(\"../assets/graphics/intro-bg1-overlay.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 236430,
+      "end": 236814,
+      "directive": "includeAsset(\"../assets/graphics/intro-bg2-overlay.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 236819,
+      "end": 240915,
+      "directive": "includeAsset(\"../assets/graphics/intro-extra-tiles-a.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 240920,
+      "end": 245016,
+      "directive": "includeAsset(\"../assets/graphics/intro-extra-tiles-b.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 262144,
+      "end": 294912,
+      "directive": "includeAsset(\"../assets/graphics/intro-main-tiles.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 294912,
+      "end": 295424,
+      "directive": "includeAsset(\"../assets/graphics/opponent-base-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 295424,
+      "end": 295936,
+      "directive": "includeAsset(\"../assets/graphics/opponent-alternate-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 295941,
+      "end": 301829,
+      "directive": "includeAsset(\"../assets/graphics/menu-shared-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 301834,
+      "end": 303882,
+      "directive": "includeAsset(\"../assets/graphics/opponent-prompt-bg1-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 303882,
+      "end": 303946,
+      "directive": "includeAsset(\"../assets/graphics/menu-shared-transfer-suffix.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 303946,
+      "end": 303963,
+      "directive": "includeAsset(\"../assets/graphics/opponent-blank-bg2-map.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 303968,
+      "end": 306016,
+      "directive": "includeAsset(\"../assets/graphics/menu-shared-bg2-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 306021,
+      "end": 308069,
+      "directive": "includeAsset(\"../assets/graphics/opponent-selection-bg1-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 308202,
+      "end": 310250,
+      "directive": "includeAsset(\"../assets/graphics/rules-bg1-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 310250,
+      "end": 310267,
+      "directive": "includeAsset(\"../assets/graphics/rules-blank-bg2-map.json\", \"uttori.data.raw\")"
+    },
+    {
+      "start": 310272,
+      "end": 310400,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-00.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 310405,
+      "end": 310533,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-01.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 310538,
+      "end": 310666,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-02.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 310671,
+      "end": 310799,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-03.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 310804,
+      "end": 310932,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-04.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 310937,
+      "end": 311065,
+      "directive": "includeAsset(\"../assets/graphics/unindexed-rules-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 311070,
+      "end": 311198,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-06.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 311203,
+      "end": 311331,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-07.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 311336,
+      "end": 311464,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-08.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 311469,
+      "end": 311597,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-09.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 311602,
+      "end": 311730,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-12.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 311735,
+      "end": 311863,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-13.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 311868,
+      "end": 311996,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-10.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 312001,
+      "end": 312129,
+      "directive": "includeAsset(\"../assets/graphics/rules-option-11.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 312129,
+      "end": 312641,
+      "directive": "includeAsset(\"../assets/graphics/rules-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 312646,
+      "end": 320838,
+      "directive": "includeAsset(\"../assets/graphics/rules-foreground-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 327685,
+      "end": 329477,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-1-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 329477,
+      "end": 329989,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-1-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 329994,
+      "end": 354570,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-1-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 360453,
+      "end": 362245,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-2-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 362245,
+      "end": 362757,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-2-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 362762,
+      "end": 387338,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-2-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 393221,
+      "end": 395013,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-3-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 395013,
+      "end": 395525,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-3-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 395530,
+      "end": 420106,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-3-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 425989,
+      "end": 427781,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-4-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 427781,
+      "end": 428293,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-4-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 428298,
+      "end": 452874,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-4-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 458757,
+      "end": 460549,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-5-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 460549,
+      "end": 461061,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-5-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 461066,
+      "end": 485642,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-5-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 491525,
+      "end": 493317,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-6-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 493317,
+      "end": 493829,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-6-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 493834,
+      "end": 518410,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-6-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 524293,
+      "end": 526085,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-7-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 526085,
+      "end": 526597,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-7-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 526602,
+      "end": 551178,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-7-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 557061,
+      "end": 558853,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-8-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 558853,
+      "end": 559365,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-8-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 559370,
+      "end": 583946,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-8-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 589829,
+      "end": 591621,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-9-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 591621,
+      "end": 592133,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-9-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 592138,
+      "end": 616714,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-9-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 622597,
+      "end": 624389,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-10-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 624389,
+      "end": 624901,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-10-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 624906,
+      "end": 649482,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-10-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 655365,
+      "end": 657157,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-11-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 657157,
+      "end": 657669,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-11-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 657674,
+      "end": 682250,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-11-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 688133,
+      "end": 689925,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-12-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 689925,
+      "end": 690437,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-12-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 690442,
+      "end": 715018,
+      "directive": "includeAsset(\"../assets/graphics/matching-background-12-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 723166,
+      "end": 725214,
+      "directive": "includeAsset(\"../assets/graphics/title-portrait-map.json\", \"snes.tilemap.bg\")"
+    },
+    {
+      "start": 725352,
+      "end": 725864,
+      "directive": "includeAsset(\"../assets/graphics/title-palette.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 725869,
+      "end": 742253,
+      "directive": "includeAsset(\"../assets/graphics/title-portrait-tiles.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 753716,
+      "end": 753748,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-01.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 753748,
+      "end": 753780,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-02.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 753780,
+      "end": 753812,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-03.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 753812,
+      "end": 753844,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-04.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 753844,
+      "end": 753876,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-05.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 753876,
+      "end": 753908,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-06.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 753908,
+      "end": 753940,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-07.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 753940,
+      "end": 753972,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-08.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 753972,
+      "end": 754004,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-09.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 754004,
+      "end": 754036,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-10.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 754036,
+      "end": 754068,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-11.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 754068,
+      "end": 754100,
+      "directive": "includeAsset(\"../assets/graphics/opponent-palette-12.json\", \"snes.palette.bgr555\")"
+    },
+    {
+      "start": 786434,
+      "end": 787970,
+      "directive": "includeAsset(\"../assets/graphics/opponent-02-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 787972,
+      "end": 789508,
+      "directive": "includeAsset(\"../assets/graphics/opponent-02-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 789510,
+      "end": 791046,
+      "directive": "includeAsset(\"../assets/graphics/opponent-02-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 791048,
+      "end": 792584,
+      "directive": "includeAsset(\"../assets/graphics/opponent-02-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 792586,
+      "end": 794122,
+      "directive": "includeAsset(\"../assets/graphics/opponent-03-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 794124,
+      "end": 795660,
+      "directive": "includeAsset(\"../assets/graphics/opponent-03-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 795662,
+      "end": 797198,
+      "directive": "includeAsset(\"../assets/graphics/opponent-03-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 797200,
+      "end": 798736,
+      "directive": "includeAsset(\"../assets/graphics/opponent-03-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 798738,
+      "end": 800274,
+      "directive": "includeAsset(\"../assets/graphics/opponent-03-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 800276,
+      "end": 801812,
+      "directive": "includeAsset(\"../assets/graphics/opponent-03-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 801814,
+      "end": 803350,
+      "directive": "includeAsset(\"../assets/graphics/opponent-04-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 803352,
+      "end": 804888,
+      "directive": "includeAsset(\"../assets/graphics/opponent-04-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 804890,
+      "end": 806426,
+      "directive": "includeAsset(\"../assets/graphics/opponent-04-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 806428,
+      "end": 807964,
+      "directive": "includeAsset(\"../assets/graphics/opponent-04-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 807966,
+      "end": 809502,
+      "directive": "includeAsset(\"../assets/graphics/opponent-04-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 809504,
+      "end": 811040,
+      "directive": "includeAsset(\"../assets/graphics/opponent-04-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 811042,
+      "end": 812578,
+      "directive": "includeAsset(\"../assets/graphics/opponent-04-frame-09.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 812580,
+      "end": 814372,
+      "directive": "includeAsset(\"../assets/graphics/opponent-05-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 814374,
+      "end": 816166,
+      "directive": "includeAsset(\"../assets/graphics/opponent-05-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 816168,
+      "end": 817960,
+      "directive": "includeAsset(\"../assets/graphics/opponent-05-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 819202,
+      "end": 820994,
+      "directive": "includeAsset(\"../assets/graphics/opponent-05-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 821252,
+      "end": 823044,
+      "directive": "includeAsset(\"../assets/graphics/opponent-05-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 823046,
+      "end": 824838,
+      "directive": "includeAsset(\"../assets/graphics/opponent-05-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 824840,
+      "end": 826376,
+      "directive": "includeAsset(\"../assets/graphics/opponent-06-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 826378,
+      "end": 827914,
+      "directive": "includeAsset(\"../assets/graphics/opponent-06-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 827916,
+      "end": 829452,
+      "directive": "includeAsset(\"../assets/graphics/opponent-06-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 829454,
+      "end": 830990,
+      "directive": "includeAsset(\"../assets/graphics/opponent-06-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 830992,
+      "end": 832528,
+      "directive": "includeAsset(\"../assets/graphics/opponent-06-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 832530,
+      "end": 834066,
+      "directive": "includeAsset(\"../assets/graphics/opponent-06-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 834068,
+      "end": 835604,
+      "directive": "includeAsset(\"../assets/graphics/opponent-06-frame-09.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 835606,
+      "end": 837142,
+      "directive": "includeAsset(\"../assets/graphics/opponent-07-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 837144,
+      "end": 838680,
+      "directive": "includeAsset(\"../assets/graphics/opponent-07-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 838682,
+      "end": 840218,
+      "directive": "includeAsset(\"../assets/graphics/opponent-07-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 840220,
+      "end": 841756,
+      "directive": "includeAsset(\"../assets/graphics/opponent-07-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 841758,
+      "end": 843294,
+      "directive": "includeAsset(\"../assets/graphics/opponent-07-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 843296,
+      "end": 844832,
+      "directive": "includeAsset(\"../assets/graphics/opponent-07-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 844834,
+      "end": 846370,
+      "directive": "includeAsset(\"../assets/graphics/opponent-08-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 846372,
+      "end": 847908,
+      "directive": "includeAsset(\"../assets/graphics/opponent-08-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 847910,
+      "end": 849446,
+      "directive": "includeAsset(\"../assets/graphics/opponent-08-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 849448,
+      "end": 850984,
+      "directive": "includeAsset(\"../assets/graphics/opponent-08-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 851970,
+      "end": 853506,
+      "directive": "includeAsset(\"../assets/graphics/opponent-08-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 853508,
+      "end": 855044,
+      "directive": "includeAsset(\"../assets/graphics/opponent-08-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 855046,
+      "end": 856582,
+      "directive": "includeAsset(\"../assets/graphics/opponent-08-frame-09.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 856584,
+      "end": 858120,
+      "directive": "includeAsset(\"../assets/graphics/opponent-09-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 858122,
+      "end": 859658,
+      "directive": "includeAsset(\"../assets/graphics/opponent-09-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 859660,
+      "end": 861196,
+      "directive": "includeAsset(\"../assets/graphics/opponent-09-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 861198,
+      "end": 862734,
+      "directive": "includeAsset(\"../assets/graphics/opponent-09-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 862736,
+      "end": 864272,
+      "directive": "includeAsset(\"../assets/graphics/opponent-09-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 864274,
+      "end": 865810,
+      "directive": "includeAsset(\"../assets/graphics/opponent-09-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 865812,
+      "end": 867604,
+      "directive": "includeAsset(\"../assets/graphics/opponent-10-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 867862,
+      "end": 869654,
+      "directive": "includeAsset(\"../assets/graphics/opponent-10-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 869656,
+      "end": 871448,
+      "directive": "includeAsset(\"../assets/graphics/opponent-10-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 871706,
+      "end": 873498,
+      "directive": "includeAsset(\"../assets/graphics/opponent-10-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 873500,
+      "end": 875292,
+      "directive": "includeAsset(\"../assets/graphics/opponent-10-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 875294,
+      "end": 877086,
+      "directive": "includeAsset(\"../assets/graphics/opponent-10-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 877088,
+      "end": 878624,
+      "directive": "includeAsset(\"../assets/graphics/opponent-11-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 878626,
+      "end": 880162,
+      "directive": "includeAsset(\"../assets/graphics/opponent-11-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 880164,
+      "end": 881700,
+      "directive": "includeAsset(\"../assets/graphics/opponent-11-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 881702,
+      "end": 883238,
+      "directive": "includeAsset(\"../assets/graphics/opponent-11-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 884738,
+      "end": 886274,
+      "directive": "includeAsset(\"../assets/graphics/opponent-11-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 886276,
+      "end": 887812,
+      "directive": "includeAsset(\"../assets/graphics/opponent-11-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 887814,
+      "end": 889606,
+      "directive": "includeAsset(\"../assets/graphics/opponent-12-frame-00.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 889608,
+      "end": 891400,
+      "directive": "includeAsset(\"../assets/graphics/opponent-12-frame-01.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 891402,
+      "end": 893194,
+      "directive": "includeAsset(\"../assets/graphics/opponent-12-frame-02.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 893196,
+      "end": 894988,
+      "directive": "includeAsset(\"../assets/graphics/opponent-12-frame-04.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 894990,
+      "end": 896782,
+      "directive": "includeAsset(\"../assets/graphics/opponent-12-frame-06.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 896784,
+      "end": 898576,
+      "directive": "includeAsset(\"../assets/graphics/opponent-12-frame-07.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 898578,
+      "end": 900370,
+      "directive": "includeAsset(\"../assets/graphics/opponent-12-frame-08.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 900628,
+      "end": 902420,
+      "directive": "includeAsset(\"../assets/graphics/opponent-12-frame-09.json\", \"snes.tile.4bpp\")"
+    },
+    {
+      "start": 983174,
+      "end": 985786,
+      "assembly": "assets/native/spc700-driver.asm",
+      "symbols": {},
+      "comment": "Boot upload packet 0. The SPC700 driver runs at $02C0 in ARAM."
+    },
+    {
+      "start": 992992,
+      "end": 993130,
+      "assembly": "assets/native/spc700-instruments.asm",
+      "symbols": {},
+      "comment": "Instrument presets uploaded to ARAM $325C."
+    },
+    {
+      "start": 993134,
+      "end": 996797,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-00.json\", \"snes.brr\")"
+    },
+    {
+      "start": 996797,
+      "end": 997706,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-01.json\", \"snes.brr\")"
+    },
+    {
+      "start": 997706,
+      "end": 999677,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-02.json\", \"snes.brr\")"
+    },
+    {
+      "start": 999677,
+      "end": 1001369,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-03.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1001369,
+      "end": 1002215,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-04.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1002215,
+      "end": 1002278,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-05.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1002278,
+      "end": 1002692,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-06.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1002692,
+      "end": 1003394,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-07.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1003394,
+      "end": 1003493,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-08.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1003493,
+      "end": 1003547,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-09.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1003547,
+      "end": 1003610,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-0a.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1003610,
+      "end": 1003655,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-0b.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1003655,
+      "end": 1003718,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-0c.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1003718,
+      "end": 1004195,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-0d.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1004195,
+      "end": 1004240,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-0e.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1004240,
+      "end": 1005266,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-0f.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1005266,
+      "end": 1006679,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-10.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1006679,
+      "end": 1008128,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-11.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1008128,
+      "end": 1011341,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-12.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1011341,
+      "end": 1011881,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-13.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1024823,
+      "end": 1026290,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-15.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1026290,
+      "end": 1029107,
+      "directive": "includeAsset(\"../assets/audio/spc-sample-16.json\", \"snes.brr\")"
+    },
+    {
+      "start": 1034163,
+      "end": 1034893,
+      "assembly": "assets/native/card-table-music.asm",
+      "symbols": {},
+      "comment": "Card-table sequence with five looping DSP voices."
+    }
+  ]
+}

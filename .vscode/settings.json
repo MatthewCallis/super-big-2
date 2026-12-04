@@ -1,0 +1,46 @@
+{
+  "asm.editorInfo.preset": "compact",
+  "asm.editorInfo.inline.enabled": true,
+  "asm.editorInfo.inline.placement": "aligned",
+  "asm.editorInfo.inline.column": 80,
+  "asm.editorInfo.inline.maxCharacters": 120,
+  "asm.editorInfo.inline.color": "editorCodeLens.foreground",
+  "asm.editorInfo.inline.separator": " - ",
+  "asm.editorInfo.inline.parts": [
+    "${output_offsets}",
+    "exec ${execution_counts}"
+  ],
+  "asm.editorInfo.hover.enabled": true,
+  "asm.editorInfo.hover.rows": [
+    "Output Offsets: ${output_offsets}",
+    "Execution Observations: ${execution_observations}"
+  ],
+
+  "asm.configFile": "source/uttori-asm.config.json",
+  "asm.plugins": [],
+  "asm.target": "",
+  "asm.architecture": "",
+  "asm.entryPoints": [
+    "source/main.asm"
+  ],
+  "asm.includePaths": [],
+  "asm.buildOutput": "",
+  "asm.baseImage": "",
+
+  "asm.analysisProject": ".uttori-local/evidence",
+  "asm.analysis.maxWorkItems": 60000000,
+  "asm.analysis.maxMemoryMiB": 24576,
+  "asm.analysis.cacheMaxMiB": 256,
+  "asm.analysis.storageMaxMiB": 0,
+
+  "asm.trace.indexMode": "full",
+  "asm.trace.maxImportSizeMiB": 16384,
+  "asm.debug.captureSink": "native-file",
+  "asm.debug.traceMode": "lossless-instructions",
+  "asm.debug.traceDetail": "full",
+  "asm.debug.liveBusAnalysis": false,
+  "asm.debug.liveBusMaxLagMiB": 256,
+  "asm.debug.captureContext": true,
+
+  "uttoriAsmLanguageServer.trace.server": "off"
+}

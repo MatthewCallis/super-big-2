@@ -1,0 +1,102 @@
+{
+  "kind": "snes-palette-bgr555",
+  "previewImage": "previews/opponent-palette-01.png",
+  "colors": [
+    {
+      "red": 17,
+      "green": 26,
+      "blue": 22,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 29,
+      "green": 8,
+      "blue": 14,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 29,
+      "green": 21,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 14,
+      "green": 10,
+      "blue": 17,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 17,
+      "green": 10,
+      "blue": 29,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 23,
+      "green": 23,
+      "blue": 27,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 12,
+      "green": 25,
+      "blue": 27,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 8,
+      "green": 14,
+      "blue": 10,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 8,
+      "green": 23,
+      "blue": 8,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 23,
+      "blue": 2,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 29,
+      "green": 17,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 25,
+      "blue": 23,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 29,
+      "green": 17,
+      "blue": 14,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 24,
+      "green": 10,
+      "blue": 1,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    }
+  ]
+}

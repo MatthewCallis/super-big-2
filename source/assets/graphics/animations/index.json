@@ -1,0 +1,2963 @@
+{
+  "romSha256": "1a99d496cd75fb320e0f30d8fdf087762f7c474205bf61d1894cb08a1b297bf3",
+  "sceneAnimations": [
+    {
+      "file": "boot-intro.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 209,
+      "durationMs": 14810,
+      "quantizedSourceFrames": 0,
+      "sha256": "243dfd3f66ac8d7aff3c48509c94f0914457dde5c261fd4150d0ffcb5bc5f55f",
+      "replay": "boot",
+      "fields": [
+        110,
+        1000
+      ],
+      "save": null,
+      "saveSha256": null,
+      "inputs": []
+    },
+    {
+      "file": "title.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 206,
+      "durationMs": 70820,
+      "quantizedSourceFrames": 0,
+      "sha256": "f15ee7377cc1631b79b83dcbd69beeb63599a48a77e1be4b215128209db5e783",
+      "replay": "title-extended",
+      "fields": [
+        1024,
+        5280
+      ],
+      "save": null,
+      "saveSha256": null,
+      "inputs": [],
+      "repeatVerifiedFields": 4256
+    },
+    {
+      "file": "rules-menu.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 205,
+      "durationMs": 4670,
+      "quantizedSourceFrames": 0,
+      "sha256": "5d247569442a97c792b33ecd254bae7e731ea0efebae2d46b565b886f6720156",
+      "replay": "rules-menu",
+      "fields": [
+        0,
+        281
+      ],
+      "save": ".uttori-local/captures/scene-rules.act2.context/start.bst",
+      "saveSha256": "fa72677e7bd53a847b4842d5dbcd38e86ad7252e048b60c5211524c58beaa219",
+      "inputs": [
+        "80:84:Right",
+        "89:93:Right",
+        "98:102:Down",
+        "110:114:Right",
+        "119:123:Right",
+        "128:132:Down",
+        "140:144:Right",
+        "149:153:Right",
+        "158:162:Down",
+        "170:174:Right",
+        "179:183:Right",
+        "188:192:Down",
+        "200:204:Right",
+        "209:213:Right",
+        "218:222:Down",
+        "230:234:Right",
+        "239:243:Right",
+        "248:252:Down"
+      ]
+    },
+    {
+      "file": "opponent-select.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 306,
+      "durationMs": 6000,
+      "quantizedSourceFrames": 0,
+      "sha256": "034d258b815a64591c23655748a0fe6eab763d75efb7b9ae5a2ca09f2795508e",
+      "replay": "opponent-select",
+      "fields": [
+        0,
+        361
+      ],
+      "save": ".uttori-local/captures/scene-opponents.act2.context/start.bst",
+      "saveSha256": "c7d09dd8eabe26dc61d8ccd910361c89e1418bada6efdc0a12b31efc913f5765",
+      "inputs": [
+        "35:42:Right",
+        "74:81:Left"
+      ]
+    },
+    {
+      "file": "card-table-deal.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 510,
+      "durationMs": 15360,
+      "quantizedSourceFrames": 0,
+      "sha256": "54dab7fcbc7f7a0f0b8a2f1665f8085bedff66ff5ced8aff27b13f3fe2686d61",
+      "replay": "card-table-deal",
+      "fields": [
+        228,
+        1151
+      ],
+      "save": ".uttori-local/captures/bank-assets-seat-3.act2.context/start.bst",
+      "saveSha256": "62b8b77fc36d38a900fed267f750516b4bc9c1c77c3407656dbda2d046c36350",
+      "inputs": [
+        "35:42:Right",
+        "74:81:Left",
+        "120:127:Left",
+        "170:177:A"
+      ]
+    },
+    {
+      "file": "game-over.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 48,
+      "durationMs": 5990,
+      "quantizedSourceFrames": 0,
+      "sha256": "84271f32f1ea7aebbb3e3523c3524cd4549f3b7401f3a35a0068c9b719afd8a6",
+      "replay": "game-over",
+      "fields": [
+        1,
+        361
+      ],
+      "save": ".uttori-local/captures/scene-game-over.act2.context/start.bst",
+      "saveSha256": "c5228e7cdc46807ec3187623ccb392257f9be0eba6469a50f73523c77ac6353c",
+      "inputs": []
+    },
+    {
+      "file": "magic-menu.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 96,
+      "durationMs": 4440,
+      "quantizedSourceFrames": 0,
+      "sha256": "7fc2e88eb8c16df2e367a3ea886f4c7cb88a9dd11ae9548584f45496f5bfb5f0",
+      "replay": "magic-menu",
+      "fields": [
+        34,
+        301
+      ],
+      "save": ".uttori-local/captures/scene-magic.act2.context/start.bst",
+      "saveSha256": "d1653e3683ce1c9124713b859db8efb1d1454814b81e3568bdd6b52e87898975",
+      "inputs": []
+    },
+    {
+      "file": "match-victory.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 217,
+      "durationMs": 9330,
+      "quantizedSourceFrames": 0,
+      "sha256": "37dd522c476551acea9f91903cb86b296321afe254872c214707c0f93b782502",
+      "replay": "match-victory",
+      "fields": [
+        0,
+        561
+      ],
+      "save": ".uttori-local/states/victory/three-natural/before-final-card.bs1",
+      "saveSha256": "71b7a5e78613ef0c0b70064b12cc4eebafb06e4314f3c972302ada613c81ed94",
+      "inputs": [
+        "12:16:A",
+        "29:36:B"
+      ]
+    },
+    {
+      "file": "match-restart.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 90,
+      "durationMs": 2600,
+      "quantizedSourceFrames": 0,
+      "sha256": "fc3e1cbd919542ca57bd07e8127352401f7d6d845f54d88694873e7dea745921",
+      "replay": "match-restart",
+      "fields": [
+        124,
+        280
+      ],
+      "save": ".uttori-local/states/victory/three-natural/before-match-restart.bs1",
+      "saveSha256": "0f157ae3fcd94f75b098a0b99b7535ae3a718c1a80c5759fdf2d77716dbcdbac",
+      "inputs": []
+    },
+    {
+      "file": "matching-board-1-entrance.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 71,
+      "durationMs": 5010,
+      "quantizedSourceFrames": 0,
+      "sha256": "2256fce0c168256e7cf694aaeab3abfbe64565da71a03b58f6d97491d2cf30af",
+      "replay": "matching-board-1-entrance",
+      "fields": [
+        0,
+        301
+      ],
+      "save": ".uttori-local/states/victory/bonus-backgrounds/before-board-1.bs1",
+      "saveSha256": "b72a1780a8f60226af7a975120eebde7c8d9db2f73b20b91eb200868b1d422c2",
+      "inputs": []
+    },
+    {
+      "file": "matching-board-1-clear.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 39,
+      "durationMs": 7090,
+      "quantizedSourceFrames": 0,
+      "sha256": "9c24068ddcc96c4a05894d9dfc6e770621c7fe9a93dab7d96cbdb3c9ac39d099",
+      "replay": "matching-board-1-clear",
+      "fields": [
+        0,
+        426
+      ],
+      "save": ".uttori-local/states/victory/three-natural/board-1-before-last-attempt.bs1",
+      "saveSha256": "635a1ba0f72e5c7e676aaf71b71eb613a9ac292e26acd89b3f4a58928b2bc120",
+      "inputs": [
+        "8:14:A"
+      ]
+    },
+    {
+      "file": "matching-board-2-entrance.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 46,
+      "durationMs": 5010,
+      "quantizedSourceFrames": 0,
+      "sha256": "d2c24463c779c357698123fdb234c1f8fe035498016658694c10c9c94a89ac49",
+      "replay": "matching-board-2-entrance",
+      "fields": [
+        0,
+        301
+      ],
+      "save": ".uttori-local/states/victory/bonus-backgrounds/before-board-2.bs1",
+      "saveSha256": "9c9f3b8c759e1331f7e895bb6d627777884c19d9be0095d8a0fb56dccc746364",
+      "inputs": []
+    },
+    {
+      "file": "matching-board-2-clear.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 41,
+      "durationMs": 7090,
+      "quantizedSourceFrames": 0,
+      "sha256": "89cda695a13d80d8c27ff3fe2a69fcdbc9dfad008688f75f2a15a642efbedfc3",
+      "replay": "matching-board-2-clear",
+      "fields": [
+        0,
+        426
+      ],
+      "save": ".uttori-local/states/victory/three-natural/board-2-before-last-attempt.bs1",
+      "saveSha256": "d0cb9f55d74dd7d4b2478a13254918fe1815ded0bd4afaece52a63400df80872",
+      "inputs": [
+        "8:14:A"
+      ]
+    },
+    {
+      "file": "matching-board-3-entrance.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 57,
+      "durationMs": 5010,
+      "quantizedSourceFrames": 0,
+      "sha256": "3ced269b0bdb1ea86d2a238f406cd3606cfb27760a168f06b947d6c6298cd4b5",
+      "replay": "matching-board-3-entrance",
+      "fields": [
+        0,
+        301
+      ],
+      "save": ".uttori-local/states/victory/bonus-backgrounds/before-board-3.bs1",
+      "saveSha256": "fa1f06477c82e2fb3ec7b31d4335a712f6070e970fd5890945a7f32579ec6c19",
+      "inputs": []
+    },
+    {
+      "file": "matching-board-3-clear.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 43,
+      "durationMs": 7090,
+      "quantizedSourceFrames": 0,
+      "sha256": "a8673686758933faabe8db3b5a7d52e3c841bcbcf64df25b444021820025c511",
+      "replay": "matching-board-3-clear",
+      "fields": [
+        0,
+        426
+      ],
+      "save": ".uttori-local/states/victory/three-natural/board-3-before-last-attempt.bs1",
+      "saveSha256": "96a6d1abdaea5bf3b0f8c0addec1ad853d5c9b54423dc433642faa104ede0180",
+      "inputs": [
+        "8:14:A"
+      ]
+    },
+    {
+      "file": "magic-choice-0.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 35,
+      "durationMs": 4180,
+      "quantizedSourceFrames": 0,
+      "sha256": "06db6209172c27ec2754f58beaa8a09e863565f4e4744d289497cbbc68cd1c9d",
+      "replay": "magic-choice-0",
+      "fields": [
+        0,
+        251
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-effects/choice-0.bs1",
+      "saveSha256": "3097506967c0cec00b7923bd58d92fcda7632fce39cad6bec7168d1e41da6ed7",
+      "inputs": [
+        "35:42:Start",
+        "70:77:A",
+        "95:103:Start"
+      ]
+    },
+    {
+      "file": "magic-choice-1.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 34,
+      "durationMs": 4180,
+      "quantizedSourceFrames": 0,
+      "sha256": "245ae1d9fcb0d6e85da148a2d1db4fa77eb5196cf0d707b678065bfad5ad113d",
+      "replay": "magic-choice-1",
+      "fields": [
+        0,
+        251
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-effects/choice-1.bs1",
+      "saveSha256": "6240db22d1cb9f0a4846d5a693eda4eef17cc8cacf78b05acd1451b43ebb3fa0",
+      "inputs": [
+        "35:42:Start",
+        "65:72:A",
+        "90:96:Right",
+        "112:119:A",
+        "145:153:Start"
+      ]
+    },
+    {
+      "file": "magic-choice-2.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 63,
+      "durationMs": 4180,
+      "quantizedSourceFrames": 0,
+      "sha256": "364ebaba3cf3313307400628471333c2f6f06e40c5763bd3549ecd59bf39ae30",
+      "replay": "magic-choice-2",
+      "fields": [
+        0,
+        251
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-effects/choice-2.bs1",
+      "saveSha256": "e1c1928ce74c2da49f5840b8fc8c0d6a912d0f41edd9e31c51a25c1186225713",
+      "inputs": [
+        "35:39:Right",
+        "80:86:Left",
+        "125:133:Start"
+      ]
+    },
+    {
+      "file": "magic-choice-3.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 63,
+      "durationMs": 4180,
+      "quantizedSourceFrames": 0,
+      "sha256": "2a3ccc8c5ef13626e61f1b92b3d180f67cad0f6e92be87af0300c16743fb5af3",
+      "replay": "magic-choice-3",
+      "fields": [
+        0,
+        251
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-effects/choice-3.bs1",
+      "saveSha256": "b905e4d1f0c4fc70721d59349b6ca48204861d63fd600f2c01148500343bf09b",
+      "inputs": [
+        "36:40:Left",
+        "84:90:Right",
+        "125:133:Start"
+      ]
+    },
+    {
+      "file": "magic-choice-4.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 62,
+      "durationMs": 4180,
+      "quantizedSourceFrames": 0,
+      "sha256": "15317ea30f1cad25b7515702d9bfcabfaa05738f9d155693a84152134f23a0c2",
+      "replay": "magic-choice-4",
+      "fields": [
+        0,
+        251
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-effects/choice-4.bs1",
+      "saveSha256": "9b0f499baedd54ee23a1c87ab9d4d068340490f076ba9e3ecf69dcd0262469ff",
+      "inputs": [
+        "35:39:Right",
+        "125:133:Start"
+      ]
+    },
+    {
+      "file": "magic-menu-choice-0.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 71,
+      "durationMs": 7010,
+      "quantizedSourceFrames": 0,
+      "sha256": "417ca1d59258d1bfcaa46084ada244b5d5ba8b95d345db66e6cd5d16e8283ecd",
+      "replay": "magic-menu-choice-0",
+      "fields": [
+        0,
+        421
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-menu.bs1",
+      "saveSha256": "a50a12136531d42d02586f18ee552b06fa60aa69563d9f40fea2c1bb303cfc96",
+      "inputs": [
+        "55:64:A"
+      ]
+    },
+    {
+      "file": "magic-menu-choice-1.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 74,
+      "durationMs": 7010,
+      "quantizedSourceFrames": 0,
+      "sha256": "372e8382362098c41bebf2fffe863223e7249608ca5e95eef9b863ae2e4c9c53",
+      "replay": "magic-menu-choice-1",
+      "fields": [
+        0,
+        421
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-menu.bs1",
+      "saveSha256": "a50a12136531d42d02586f18ee552b06fa60aa69563d9f40fea2c1bb303cfc96",
+      "inputs": [
+        "30:35:Down",
+        "77:86:A"
+      ]
+    },
+    {
+      "file": "magic-menu-choice-2.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 106,
+      "durationMs": 7010,
+      "quantizedSourceFrames": 0,
+      "sha256": "8bda53fab4c5d6d9c5b4753c9638ca94b911443069e3934a2ff6fe268f5a6b54",
+      "replay": "magic-menu-choice-2",
+      "fields": [
+        0,
+        421
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-menu.bs1",
+      "saveSha256": "a50a12136531d42d02586f18ee552b06fa60aa69563d9f40fea2c1bb303cfc96",
+      "inputs": [
+        "30:35:Down",
+        "52:57:Down",
+        "99:108:A"
+      ]
+    },
+    {
+      "file": "magic-menu-choice-3.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 107,
+      "durationMs": 7010,
+      "quantizedSourceFrames": 0,
+      "sha256": "2fb08aab57148e6ffbec6c4f78cd59041d15e0738b5596e6827d85abd908af50",
+      "replay": "magic-menu-choice-3",
+      "fields": [
+        0,
+        421
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-menu.bs1",
+      "saveSha256": "a50a12136531d42d02586f18ee552b06fa60aa69563d9f40fea2c1bb303cfc96",
+      "inputs": [
+        "30:35:Down",
+        "52:57:Down",
+        "74:79:Down",
+        "121:130:A"
+      ]
+    },
+    {
+      "file": "magic-menu-choice-4.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 106,
+      "durationMs": 7010,
+      "quantizedSourceFrames": 0,
+      "sha256": "f488730e22599876321d966d8d4d05aa7cff5c0cac4c8268982a1c6f1d8efc46",
+      "replay": "magic-menu-choice-4",
+      "fields": [
+        0,
+        421
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-menu.bs1",
+      "saveSha256": "a50a12136531d42d02586f18ee552b06fa60aa69563d9f40fea2c1bb303cfc96",
+      "inputs": [
+        "30:35:Down",
+        "52:57:Down",
+        "74:79:Down",
+        "96:101:Down",
+        "143:152:A"
+      ]
+    },
+    {
+      "file": "magic-menu-choice-5.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 99,
+      "durationMs": 7010,
+      "quantizedSourceFrames": 0,
+      "sha256": "8c03650c510d44d41b49de1508c2d40514176c85a2c2393e13b09447a8e5aa28",
+      "replay": "magic-menu-choice-5",
+      "fields": [
+        0,
+        421
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-menu.bs1",
+      "saveSha256": "a50a12136531d42d02586f18ee552b06fa60aa69563d9f40fea2c1bb303cfc96",
+      "inputs": [
+        "30:35:Down",
+        "52:57:Down",
+        "74:79:Down",
+        "96:101:Down",
+        "118:123:Down",
+        "165:174:A"
+      ]
+    },
+    {
+      "file": "magic-menu-choice-6.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 103,
+      "durationMs": 7010,
+      "quantizedSourceFrames": 0,
+      "sha256": "8a25b8becf8a32c79d780acb64f680be37dbe46470df1ec8a42527117e9d25fb",
+      "replay": "magic-menu-choice-6",
+      "fields": [
+        0,
+        421
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-menu.bs1",
+      "saveSha256": "a50a12136531d42d02586f18ee552b06fa60aa69563d9f40fea2c1bb303cfc96",
+      "inputs": [
+        "30:35:Down",
+        "52:57:Down",
+        "74:79:Down",
+        "96:101:Down",
+        "118:123:Down",
+        "140:145:Down",
+        "187:196:A"
+      ]
+    },
+    {
+      "file": "magic-menu-choice-7.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 105,
+      "durationMs": 7010,
+      "quantizedSourceFrames": 0,
+      "sha256": "58f8e0e9e674a665994b7ffe96310be68984612b61c511843bbd2cff97841fc9",
+      "replay": "magic-menu-choice-7",
+      "fields": [
+        0,
+        421
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-menu.bs1",
+      "saveSha256": "a50a12136531d42d02586f18ee552b06fa60aa69563d9f40fea2c1bb303cfc96",
+      "inputs": [
+        "30:35:Down",
+        "52:57:Down",
+        "74:79:Down",
+        "96:101:Down",
+        "118:123:Down",
+        "140:145:Down",
+        "162:167:Down",
+        "209:218:A"
+      ]
+    },
+    {
+      "file": "magic-choice-4-opponent.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 62,
+      "durationMs": 4180,
+      "quantizedSourceFrames": 0,
+      "sha256": "3c617c4b5bf08c6325cc2a9be12cc32747be0a2e154a9bcaecffe14b127cecbc",
+      "replay": "magic-choice-4-opponent",
+      "fields": [
+        0,
+        251
+      ],
+      "save": ".uttori-local/states/branch-follow/magic-effects/choice-4.bs1",
+      "saveSha256": "9b0f499baedd54ee23a1c87ab9d4d068340490f076ba9e3ecf69dcd0262469ff",
+      "inputs": [
+        "35:39:Left",
+        "125:133:Start"
+      ]
+    },
+    {
+      "file": "optional-ppu-warning.gif",
+      "size": [
+        256,
+        224
+      ],
+      "gifFrames": 124,
+      "durationMs": 4980,
+      "quantizedSourceFrames": 0,
+      "sha256": "4fe1071dc434c0fc30ea7e0cbd5c1534c95e604c51ef430633f9ed0755640647",
+      "replay": "optional-ppu-warning",
+      "fields": [
+        2,
+        301
+      ],
+      "save": ".uttori-local/captures/audit-bank000-optional-ppu.act2.context/start.bst",
+      "saveSha256": "bd7b0a4134410dfe1f71d146167c12e381b1ed69971114f1b4672ce1095b811c",
+      "inputs": [],
+      "diagnostic": "Live work RAM word at $7E:0CB4 set to $0001 before the optional PPU check at $00:FD2F."
+    }
+  ],
+  "portraitTilemap": {
+    "capture": "scene-opponents",
+    "vramByteOffset": 49152,
+    "vramSha256": "1fd97d7a438accb7b84fdf59c2c67614b92d137348df61a453b8fb3177d72c68"
+  },
+  "portraitCycles": [
+    {
+      "portrait": 0,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19199,
+      "packetRomOffsets": [
+        754978,
+        759592,
+        754978,
+        759592,
+        754978,
+        759592,
+        754978,
+        759592
+      ],
+      "paletteRomOffset": 294976,
+      "file": "portrait-00-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "eb444c90d668b1d9eaa25e7b23e511c7d6c6429d682856e3285e430d5e18572b"
+    },
+    {
+      "portrait": 0,
+      "cycle": 1,
+      "slotOrder": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3
+      ],
+      "sequenceRomOffset": 19215,
+      "packetRomOffsets": [
+        761130,
+        762668,
+        761130,
+        762668,
+        761130,
+        762668,
+        761130,
+        762668
+      ],
+      "paletteRomOffset": 294976,
+      "file": "portrait-00-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "00f3d158575d171d3cc533ebc16f8122535faf69cd2be9b4368cdd32d28e1aea"
+    },
+    {
+      "portrait": 0,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19231,
+      "packetRomOffsets": [
+        754978,
+        764206,
+        754978,
+        764206,
+        754978,
+        764206,
+        754978,
+        764206
+      ],
+      "paletteRomOffset": 294976,
+      "file": "portrait-00-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "2a4497ad10aa1ee2a905ebe20bfd2ea9d429ec271fcf1591df6a9a908a928580"
+    },
+    {
+      "portrait": 0,
+      "cycle": 3,
+      "slotOrder": [
+        6,
+        7,
+        6,
+        7,
+        6,
+        7,
+        6,
+        7
+      ],
+      "sequenceRomOffset": 19247,
+      "packetRomOffsets": [
+        765744,
+        767282,
+        765744,
+        767282,
+        765744,
+        767282,
+        765744,
+        767282
+      ],
+      "paletteRomOffset": 294976,
+      "file": "portrait-00-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "1bb9cb945c6d8f90f6607b0ead60ef8c73937beba8314dea6dc5c3fbb0b62641"
+    },
+    {
+      "portrait": 0,
+      "cycle": 4,
+      "slotOrder": [
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9
+      ],
+      "sequenceRomOffset": 19263,
+      "packetRomOffsets": [
+        768820,
+        770358,
+        768820,
+        770358,
+        768820,
+        770358,
+        768820,
+        770358
+      ],
+      "paletteRomOffset": 294976,
+      "file": "portrait-00-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "18d8d146d0b7bf3ccc53f91e4bc4a956f764fae55cc1e23213b6a31c0297950e"
+    },
+    {
+      "portrait": 1,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19279,
+      "packetRomOffsets": [
+        771896,
+        773690,
+        771896,
+        773690,
+        771896,
+        773690,
+        771896,
+        773690
+      ],
+      "paletteRomOffset": 753716,
+      "file": "portrait-01-cycle-1.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "02af89aaaf4527d892541f0ad65f29cada3efdecd93f76c53f57b5cf1c26228a"
+    },
+    {
+      "portrait": 1,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19295,
+      "packetRomOffsets": [
+        771896,
+        775484,
+        771896,
+        775484,
+        771896,
+        775484,
+        771896,
+        775484
+      ],
+      "paletteRomOffset": 753716,
+      "file": "portrait-01-cycle-2.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "4b4bca5ae33a6f8fa0bcb005447121be68da8039e7eb02eb9c46554aa0eaf7e0"
+    },
+    {
+      "portrait": 1,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19311,
+      "packetRomOffsets": [
+        771896,
+        777278,
+        771896,
+        777278,
+        771896,
+        777278,
+        771896,
+        777278
+      ],
+      "paletteRomOffset": 753716,
+      "file": "portrait-01-cycle-3.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "7d15ffa77c17cd7b778260e4cd553c6b4af4a2a31511fa01a834dc8a11818ee4"
+    },
+    {
+      "portrait": 1,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19327,
+      "packetRomOffsets": [
+        771896,
+        779072,
+        771896,
+        779072,
+        771896,
+        779072,
+        771896,
+        779072
+      ],
+      "paletteRomOffset": 753716,
+      "file": "portrait-01-cycle-4.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "c13494c4a78a18964b3ebf8a4ce555e25f11a43ce538f1de67abe0d810c3e373"
+    },
+    {
+      "portrait": 1,
+      "cycle": 4,
+      "slotOrder": [
+        0,
+        9,
+        0,
+        9,
+        0,
+        9,
+        0,
+        9
+      ],
+      "sequenceRomOffset": 19343,
+      "packetRomOffsets": [
+        771896,
+        780866,
+        771896,
+        780866,
+        771896,
+        780866,
+        771896,
+        780866
+      ],
+      "paletteRomOffset": 753716,
+      "file": "portrait-01-cycle-5.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "48adfff0cd2dd6497a3c49d38c7bd64cfbb10784e8284310844b6a7cf7dd0de6"
+    },
+    {
+      "portrait": 2,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19279,
+      "packetRomOffsets": [
+        782660,
+        784198,
+        782660,
+        784198,
+        782660,
+        784198,
+        782660,
+        784198
+      ],
+      "paletteRomOffset": 753748,
+      "file": "portrait-02-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "ecf30105bfad3933bc6df08a9a6996efc5b4952451fca55efe5f63db5ee88eaa"
+    },
+    {
+      "portrait": 2,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19295,
+      "packetRomOffsets": [
+        782660,
+        786432,
+        782660,
+        786432,
+        782660,
+        786432,
+        782660,
+        786432
+      ],
+      "paletteRomOffset": 753748,
+      "file": "portrait-02-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "8cdc8f7592e4723b0eb844e47bd01d0b176fb875002d5861efc02708cdeb5e45"
+    },
+    {
+      "portrait": 2,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19311,
+      "packetRomOffsets": [
+        782660,
+        787970,
+        782660,
+        787970,
+        782660,
+        787970,
+        782660,
+        787970
+      ],
+      "paletteRomOffset": 753748,
+      "file": "portrait-02-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "ae481e00315fd309ca67e8ea6a7fc5a8fd9e681bb44d76206d39869273e11366"
+    },
+    {
+      "portrait": 2,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19327,
+      "packetRomOffsets": [
+        782660,
+        789508,
+        782660,
+        789508,
+        782660,
+        789508,
+        782660,
+        789508
+      ],
+      "paletteRomOffset": 753748,
+      "file": "portrait-02-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "3c9d26864a2b4032cf74b25767ac8afb7c4d3d3b296c0838c6be53fe11592a92"
+    },
+    {
+      "portrait": 2,
+      "cycle": 4,
+      "slotOrder": [
+        0,
+        9,
+        0,
+        9,
+        0,
+        9,
+        0,
+        9
+      ],
+      "sequenceRomOffset": 19343,
+      "packetRomOffsets": [
+        782660,
+        791046,
+        782660,
+        791046,
+        782660,
+        791046,
+        782660,
+        791046
+      ],
+      "paletteRomOffset": 753748,
+      "file": "portrait-02-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "9c881c1459fcb8ff4140ce325c7f53bd8cf1dadaa6be7ad3ffa22387e4a6d46f"
+    },
+    {
+      "portrait": 3,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19279,
+      "packetRomOffsets": [
+        792584,
+        794122,
+        792584,
+        794122,
+        792584,
+        794122,
+        792584,
+        794122
+      ],
+      "paletteRomOffset": 753780,
+      "file": "portrait-03-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "3e6d892a5330d96ffd1ffd811280f797d0de94fddd03f7144d7f4b9ab56b550a"
+    },
+    {
+      "portrait": 3,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19295,
+      "packetRomOffsets": [
+        792584,
+        795660,
+        792584,
+        795660,
+        792584,
+        795660,
+        792584,
+        795660
+      ],
+      "paletteRomOffset": 753780,
+      "file": "portrait-03-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "46c0acba7590969767797c8fb831da38eff7fc6c21a6d5f0aff76dddaaca87e8"
+    },
+    {
+      "portrait": 3,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19311,
+      "packetRomOffsets": [
+        792584,
+        797198,
+        792584,
+        797198,
+        792584,
+        797198,
+        792584,
+        797198
+      ],
+      "paletteRomOffset": 753780,
+      "file": "portrait-03-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "c95050628d90c66f168d39739ff86a11d8d2737b1df8186b72377e2de140e440"
+    },
+    {
+      "portrait": 3,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19327,
+      "packetRomOffsets": [
+        792584,
+        798736,
+        792584,
+        798736,
+        792584,
+        798736,
+        792584,
+        798736
+      ],
+      "paletteRomOffset": 753780,
+      "file": "portrait-03-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "308e7361be1e6fe11f340635538d3ed6efc1f52e210ef7b846e3fac3f0722cf2"
+    },
+    {
+      "portrait": 3,
+      "cycle": 4,
+      "slotOrder": [
+        0,
+        9,
+        0,
+        9,
+        0,
+        9,
+        0,
+        9
+      ],
+      "sequenceRomOffset": 19343,
+      "packetRomOffsets": [
+        792584,
+        800274,
+        792584,
+        800274,
+        792584,
+        800274,
+        792584,
+        800274
+      ],
+      "paletteRomOffset": 753780,
+      "file": "portrait-03-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "c85615988edc8bd7c79c5c5fa581d329d0e5689d6ab33c0845a87621f43b49de"
+    },
+    {
+      "portrait": 4,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19359,
+      "packetRomOffsets": [
+        801812,
+        803350,
+        801812,
+        803350,
+        801812,
+        803350,
+        801812,
+        803350
+      ],
+      "paletteRomOffset": 753812,
+      "file": "portrait-04-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "f8831bd635d22be1bd4eceedbb5dad373f9f77357fd4fce2964808f21ada953e"
+    },
+    {
+      "portrait": 4,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19375,
+      "packetRomOffsets": [
+        801812,
+        804888,
+        801812,
+        804888,
+        801812,
+        804888,
+        801812,
+        804888
+      ],
+      "paletteRomOffset": 753812,
+      "file": "portrait-04-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "1273a4fbd54ae322ff623f60404674b838badf993ec6243c72d05fd32adc669a"
+    },
+    {
+      "portrait": 4,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19391,
+      "packetRomOffsets": [
+        801812,
+        806426,
+        801812,
+        806426,
+        801812,
+        806426,
+        801812,
+        806426
+      ],
+      "paletteRomOffset": 753812,
+      "file": "portrait-04-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "8d7ec045040813980b1b80d338ebfc54a82989e2f49a42a4af4928d8ca56ceff"
+    },
+    {
+      "portrait": 4,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19407,
+      "packetRomOffsets": [
+        801812,
+        807964,
+        801812,
+        807964,
+        801812,
+        807964,
+        801812,
+        807964
+      ],
+      "paletteRomOffset": 753812,
+      "file": "portrait-04-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "f3dd4f992f9b9a51c7c67b3c5e5057d12f47d97bbd0e2f8f53a98256957e0847"
+    },
+    {
+      "portrait": 4,
+      "cycle": 4,
+      "slotOrder": [
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9
+      ],
+      "sequenceRomOffset": 19423,
+      "packetRomOffsets": [
+        809502,
+        811040,
+        809502,
+        811040,
+        809502,
+        811040,
+        809502,
+        811040
+      ],
+      "paletteRomOffset": 753812,
+      "file": "portrait-04-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "f486e5e0925dc066d6dd0b5bc4a1a76783d4fab41e03108c26b564464cff2e22"
+    },
+    {
+      "portrait": 5,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19279,
+      "packetRomOffsets": [
+        812578,
+        814372,
+        812578,
+        814372,
+        812578,
+        814372,
+        812578,
+        814372
+      ],
+      "paletteRomOffset": 753844,
+      "file": "portrait-05-cycle-1.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "e8844cb61bb0505314517a71d87ab256115fa6888ed00ba9b706cae5fae4d824"
+    },
+    {
+      "portrait": 5,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19295,
+      "packetRomOffsets": [
+        812578,
+        816166,
+        812578,
+        816166,
+        812578,
+        816166,
+        812578,
+        816166
+      ],
+      "paletteRomOffset": 753844,
+      "file": "portrait-05-cycle-2.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "11d30c754e7f57e6a6e2e4112ca608ba66810b18690286c96176f6662652f82b"
+    },
+    {
+      "portrait": 5,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19311,
+      "packetRomOffsets": [
+        812578,
+        819200,
+        812578,
+        819200,
+        812578,
+        819200,
+        812578,
+        819200
+      ],
+      "paletteRomOffset": 753844,
+      "file": "portrait-05-cycle-3.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "ecdcefcbf905e38ac88b29c12e4b1333a17e63747b9249aa00af1f25d089f1e5"
+    },
+    {
+      "portrait": 5,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19327,
+      "packetRomOffsets": [
+        812578,
+        821250,
+        812578,
+        821250,
+        812578,
+        821250,
+        812578,
+        821250
+      ],
+      "paletteRomOffset": 753844,
+      "file": "portrait-05-cycle-4.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "2564afa982ea27c540371c73743a97cb04397429fc3bb70be25cc062a294040b"
+    },
+    {
+      "portrait": 5,
+      "cycle": 4,
+      "slotOrder": [
+        0,
+        9,
+        0,
+        9,
+        0,
+        9,
+        0,
+        9
+      ],
+      "sequenceRomOffset": 19343,
+      "packetRomOffsets": [
+        812578,
+        823044,
+        812578,
+        823044,
+        812578,
+        823044,
+        812578,
+        823044
+      ],
+      "paletteRomOffset": 753844,
+      "file": "portrait-05-cycle-5.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "e4e0aaa46c987662e1c9cb23c9ce7bed568f27ed2b0231fc32e5d78d193db778"
+    },
+    {
+      "portrait": 6,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19359,
+      "packetRomOffsets": [
+        824838,
+        826376,
+        824838,
+        826376,
+        824838,
+        826376,
+        824838,
+        826376
+      ],
+      "paletteRomOffset": 753876,
+      "file": "portrait-06-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "ce094c92dd82981ef21e3051bd60ec262e63da5dd40b8e261fa42abc36b5b52a"
+    },
+    {
+      "portrait": 6,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19375,
+      "packetRomOffsets": [
+        824838,
+        827914,
+        824838,
+        827914,
+        824838,
+        827914,
+        824838,
+        827914
+      ],
+      "paletteRomOffset": 753876,
+      "file": "portrait-06-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "a53505d77fb604c2c7e2c2b0f1690bb7b2903fa94001c000ae6ce25e84a16e0c"
+    },
+    {
+      "portrait": 6,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19391,
+      "packetRomOffsets": [
+        824838,
+        829452,
+        824838,
+        829452,
+        824838,
+        829452,
+        824838,
+        829452
+      ],
+      "paletteRomOffset": 753876,
+      "file": "portrait-06-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "05ac3705f63d0bc99191e90d71091fc6bac53364d87d63bf378d37d0a7104d0f"
+    },
+    {
+      "portrait": 6,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19407,
+      "packetRomOffsets": [
+        824838,
+        830990,
+        824838,
+        830990,
+        824838,
+        830990,
+        824838,
+        830990
+      ],
+      "paletteRomOffset": 753876,
+      "file": "portrait-06-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "ea19b2e03893b002b93224f115d90180360e52683161f55339855661483ef059"
+    },
+    {
+      "portrait": 6,
+      "cycle": 4,
+      "slotOrder": [
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9
+      ],
+      "sequenceRomOffset": 19423,
+      "packetRomOffsets": [
+        832528,
+        834066,
+        832528,
+        834066,
+        832528,
+        834066,
+        832528,
+        834066
+      ],
+      "paletteRomOffset": 753876,
+      "file": "portrait-06-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "c106cc98113119e9128e04345f5cf4002c7e669becbf289c73aaca2f8f7291f6"
+    },
+    {
+      "portrait": 7,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19279,
+      "packetRomOffsets": [
+        835604,
+        837142,
+        835604,
+        837142,
+        835604,
+        837142,
+        835604,
+        837142
+      ],
+      "paletteRomOffset": 753908,
+      "file": "portrait-07-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "c2a4d8bc05bea64f519b682faa8119f7e6648b024d3d8a9d1d6d2be66faac388"
+    },
+    {
+      "portrait": 7,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19295,
+      "packetRomOffsets": [
+        835604,
+        838680,
+        835604,
+        838680,
+        835604,
+        838680,
+        835604,
+        838680
+      ],
+      "paletteRomOffset": 753908,
+      "file": "portrait-07-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "b7571ea0b6de50657ea8fd7cddeee6aa95302e8b32ccd657633e73a5340aed11"
+    },
+    {
+      "portrait": 7,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19311,
+      "packetRomOffsets": [
+        835604,
+        840218,
+        835604,
+        840218,
+        835604,
+        840218,
+        835604,
+        840218
+      ],
+      "paletteRomOffset": 753908,
+      "file": "portrait-07-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "52329b2eebd8e51271d42ca58e3f138e0b1594776975a9a59e110e072a90a8ef"
+    },
+    {
+      "portrait": 7,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19327,
+      "packetRomOffsets": [
+        835604,
+        841756,
+        835604,
+        841756,
+        835604,
+        841756,
+        835604,
+        841756
+      ],
+      "paletteRomOffset": 753908,
+      "file": "portrait-07-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "b13ae74fc477a6cebc3beb8154f22b1f566bf37592b9f4e37940ff3bee65c80c"
+    },
+    {
+      "portrait": 7,
+      "cycle": 4,
+      "slotOrder": [
+        0,
+        9,
+        0,
+        9,
+        0,
+        9,
+        0,
+        9
+      ],
+      "sequenceRomOffset": 19343,
+      "packetRomOffsets": [
+        835604,
+        843294,
+        835604,
+        843294,
+        835604,
+        843294,
+        835604,
+        843294
+      ],
+      "paletteRomOffset": 753908,
+      "file": "portrait-07-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "be6353000a95712a25865ce740e300b6e64097712f969eb8ef489ab364184edc"
+    },
+    {
+      "portrait": 8,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19359,
+      "packetRomOffsets": [
+        844832,
+        846370,
+        844832,
+        846370,
+        844832,
+        846370,
+        844832,
+        846370
+      ],
+      "paletteRomOffset": 753940,
+      "file": "portrait-08-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "f3ec9e1dffca40847b05545d0c2fa20adaba1adbf7217be5350d12808a679a80"
+    },
+    {
+      "portrait": 8,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19375,
+      "packetRomOffsets": [
+        844832,
+        847908,
+        844832,
+        847908,
+        844832,
+        847908,
+        844832,
+        847908
+      ],
+      "paletteRomOffset": 753940,
+      "file": "portrait-08-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "b108f166e679f2d48a65568c50fdced29fb77cb002f93166183cde78d39e61d4"
+    },
+    {
+      "portrait": 8,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19391,
+      "packetRomOffsets": [
+        844832,
+        849446,
+        844832,
+        849446,
+        844832,
+        849446,
+        844832,
+        849446
+      ],
+      "paletteRomOffset": 753940,
+      "file": "portrait-08-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "778c03375696f169b812adf00943405a3d89573ebe366de9102d6eefcf1e14c9"
+    },
+    {
+      "portrait": 8,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19407,
+      "packetRomOffsets": [
+        844832,
+        851968,
+        844832,
+        851968,
+        844832,
+        851968,
+        844832,
+        851968
+      ],
+      "paletteRomOffset": 753940,
+      "file": "portrait-08-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "616ba08caba4186555ac2f77454748a4715e416af9fc704be0804d5736d6cb2d"
+    },
+    {
+      "portrait": 8,
+      "cycle": 4,
+      "slotOrder": [
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9
+      ],
+      "sequenceRomOffset": 19423,
+      "packetRomOffsets": [
+        853506,
+        855044,
+        853506,
+        855044,
+        853506,
+        855044,
+        853506,
+        855044
+      ],
+      "paletteRomOffset": 753940,
+      "file": "portrait-08-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "428bcccf843e8111f512af26e39d50c094507c9075a9102b910c3a49b245fd46"
+    },
+    {
+      "portrait": 9,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19279,
+      "packetRomOffsets": [
+        856582,
+        858120,
+        856582,
+        858120,
+        856582,
+        858120,
+        856582,
+        858120
+      ],
+      "paletteRomOffset": 753972,
+      "file": "portrait-09-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "88306b55865769266b61be2de457530360a166fabbfc16daffc48a556c7b11f0"
+    },
+    {
+      "portrait": 9,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19295,
+      "packetRomOffsets": [
+        856582,
+        859658,
+        856582,
+        859658,
+        856582,
+        859658,
+        856582,
+        859658
+      ],
+      "paletteRomOffset": 753972,
+      "file": "portrait-09-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "9e5994f22357dd74112867d800aec986d53465d333da38eb4069572fd9c13c0c"
+    },
+    {
+      "portrait": 9,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19311,
+      "packetRomOffsets": [
+        856582,
+        861196,
+        856582,
+        861196,
+        856582,
+        861196,
+        856582,
+        861196
+      ],
+      "paletteRomOffset": 753972,
+      "file": "portrait-09-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "5c8ced4ac9580d22cb9a215c79de46ecb3a25eeb3342ad3e2dcd7764afbdcebd"
+    },
+    {
+      "portrait": 9,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19327,
+      "packetRomOffsets": [
+        856582,
+        862734,
+        856582,
+        862734,
+        856582,
+        862734,
+        856582,
+        862734
+      ],
+      "paletteRomOffset": 753972,
+      "file": "portrait-09-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "156dcc52faf1bff8fa1b306f514268dff9de63cafdbeb7d9cb63da7eb8d28340"
+    },
+    {
+      "portrait": 9,
+      "cycle": 4,
+      "slotOrder": [
+        0,
+        9,
+        0,
+        9,
+        0,
+        9,
+        0,
+        9
+      ],
+      "sequenceRomOffset": 19343,
+      "packetRomOffsets": [
+        856582,
+        864272,
+        856582,
+        864272,
+        856582,
+        864272,
+        856582,
+        864272
+      ],
+      "paletteRomOffset": 753972,
+      "file": "portrait-09-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "eac159cef84bbccb996bb5831a55f90d4ac02d74d73f8310304a1be07084231a"
+    },
+    {
+      "portrait": 10,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19279,
+      "packetRomOffsets": [
+        865810,
+        867860,
+        865810,
+        867860,
+        865810,
+        867860,
+        865810,
+        867860
+      ],
+      "paletteRomOffset": 754004,
+      "file": "portrait-10-cycle-1.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "d04fdca5247f9c54297d4f1f527b528ce34d83ac61079698434d1321bf449fc3"
+    },
+    {
+      "portrait": 10,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19295,
+      "packetRomOffsets": [
+        865810,
+        869654,
+        865810,
+        869654,
+        865810,
+        869654,
+        865810,
+        869654
+      ],
+      "paletteRomOffset": 754004,
+      "file": "portrait-10-cycle-2.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "6221ad64cb282045c67aa661d082cd41a997a116a9b12f7f1146deff51bc1648"
+    },
+    {
+      "portrait": 10,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19311,
+      "packetRomOffsets": [
+        865810,
+        871704,
+        865810,
+        871704,
+        865810,
+        871704,
+        865810,
+        871704
+      ],
+      "paletteRomOffset": 754004,
+      "file": "portrait-10-cycle-3.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "9460a3fd7aeb80091c8b49e2b3dedac91b716d3d147a35b209850cd489111b0f"
+    },
+    {
+      "portrait": 10,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19327,
+      "packetRomOffsets": [
+        865810,
+        873498,
+        865810,
+        873498,
+        865810,
+        873498,
+        865810,
+        873498
+      ],
+      "paletteRomOffset": 754004,
+      "file": "portrait-10-cycle-4.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "05ff9289b8fc781ffb502e51610cca12233320556969849a5cc2d1e046b0a8be"
+    },
+    {
+      "portrait": 10,
+      "cycle": 4,
+      "slotOrder": [
+        0,
+        9,
+        0,
+        9,
+        0,
+        9,
+        0,
+        9
+      ],
+      "sequenceRomOffset": 19343,
+      "packetRomOffsets": [
+        865810,
+        875292,
+        865810,
+        875292,
+        865810,
+        875292,
+        865810,
+        875292
+      ],
+      "paletteRomOffset": 754004,
+      "file": "portrait-10-cycle-5.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "cb8490690544add6ebfd8a0f6e27c6e0b7172d7765d632209f02429c68071ed6"
+    },
+    {
+      "portrait": 11,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19279,
+      "packetRomOffsets": [
+        877086,
+        878624,
+        877086,
+        878624,
+        877086,
+        878624,
+        877086,
+        878624
+      ],
+      "paletteRomOffset": 754036,
+      "file": "portrait-11-cycle-1.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "68d76d2b1dc0dcd0e0e30049f18f2f8df13d5b5c12be65de24a861cf1f7b18fe"
+    },
+    {
+      "portrait": 11,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19295,
+      "packetRomOffsets": [
+        877086,
+        880162,
+        877086,
+        880162,
+        877086,
+        880162,
+        877086,
+        880162
+      ],
+      "paletteRomOffset": 754036,
+      "file": "portrait-11-cycle-2.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "652de828829f4a96afc096ea599ebef8d0e95041870be678ca4f24c0a1839a2c"
+    },
+    {
+      "portrait": 11,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19311,
+      "packetRomOffsets": [
+        877086,
+        881700,
+        877086,
+        881700,
+        877086,
+        881700,
+        877086,
+        881700
+      ],
+      "paletteRomOffset": 754036,
+      "file": "portrait-11-cycle-3.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "5ec6e5938380de8be909c9856d2fc39ac44f165e3221b5a3e08620ec8b997902"
+    },
+    {
+      "portrait": 11,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19327,
+      "packetRomOffsets": [
+        877086,
+        884736,
+        877086,
+        884736,
+        877086,
+        884736,
+        877086,
+        884736
+      ],
+      "paletteRomOffset": 754036,
+      "file": "portrait-11-cycle-4.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "ca87e670afbe6d4d346902a3edb1edfad858d178c85fb1f41dfe567dea2bccf5"
+    },
+    {
+      "portrait": 11,
+      "cycle": 4,
+      "slotOrder": [
+        0,
+        9,
+        0,
+        9,
+        0,
+        9,
+        0,
+        9
+      ],
+      "sequenceRomOffset": 19343,
+      "packetRomOffsets": [
+        877086,
+        886274,
+        877086,
+        886274,
+        877086,
+        886274,
+        877086,
+        886274
+      ],
+      "paletteRomOffset": 754036,
+      "file": "portrait-11-cycle-5.gif",
+      "size": [
+        48,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "6967de673a12f053f8b6d2166cad5f4f65eca7d9ce1566da8c240dba382ed005"
+    },
+    {
+      "portrait": 12,
+      "cycle": 0,
+      "slotOrder": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sequenceRomOffset": 19359,
+      "packetRomOffsets": [
+        887812,
+        889606,
+        887812,
+        889606,
+        887812,
+        889606,
+        887812,
+        889606
+      ],
+      "paletteRomOffset": 754068,
+      "file": "portrait-12-cycle-1.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "aaa133c1d5c0ef4ed98f942fda157d1695aeb8fb2259ca45bb33e6340caf8a64"
+    },
+    {
+      "portrait": 12,
+      "cycle": 1,
+      "slotOrder": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "sequenceRomOffset": 19375,
+      "packetRomOffsets": [
+        887812,
+        891400,
+        887812,
+        891400,
+        887812,
+        891400,
+        887812,
+        891400
+      ],
+      "paletteRomOffset": 754068,
+      "file": "portrait-12-cycle-2.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "3f3cf566dedb888c053d4f202102bc624713fdfe71a3ae04c2edaefe8c0c89b6"
+    },
+    {
+      "portrait": 12,
+      "cycle": 2,
+      "slotOrder": [
+        0,
+        5,
+        0,
+        5,
+        0,
+        5,
+        0,
+        5
+      ],
+      "sequenceRomOffset": 19391,
+      "packetRomOffsets": [
+        887812,
+        893194,
+        887812,
+        893194,
+        887812,
+        893194,
+        887812,
+        893194
+      ],
+      "paletteRomOffset": 754068,
+      "file": "portrait-12-cycle-3.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "a4da4aa5d6751f1ad563908cb52d8b6283cfc332b186a0b464296f7a740681be"
+    },
+    {
+      "portrait": 12,
+      "cycle": 3,
+      "slotOrder": [
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7
+      ],
+      "sequenceRomOffset": 19407,
+      "packetRomOffsets": [
+        887812,
+        896782,
+        887812,
+        896782,
+        887812,
+        896782,
+        887812,
+        896782
+      ],
+      "paletteRomOffset": 754068,
+      "file": "portrait-12-cycle-4.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "a453617653dc3c62448e613c0b0f3bda5ed18652c0c7d2c62821ccf15abd74ce"
+    },
+    {
+      "portrait": 12,
+      "cycle": 4,
+      "slotOrder": [
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9
+      ],
+      "sequenceRomOffset": 19423,
+      "packetRomOffsets": [
+        898576,
+        900626,
+        898576,
+        900626,
+        898576,
+        900626,
+        898576,
+        900626
+      ],
+      "paletteRomOffset": 754068,
+      "file": "portrait-12-cycle-5.gif",
+      "size": [
+        56,
+        64
+      ],
+      "gifFrames": 8,
+      "durationMs": 4260,
+      "quantizedSourceFrames": 0,
+      "sha256": "af05f40f1645ed05b11a06eac9823dea2c6557fc4a25b519697042634d2cae01"
+    }
+  ]
+}

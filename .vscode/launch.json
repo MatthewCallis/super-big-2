@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "uttori-asm",
+      "request": "launch",
+      "name": "Debug Rebuilt ROM (ares)",
+      "backend": "ares",
+      "sourceRoot": "${workspaceFolder}",
+      "runtimeManifest": "${workspaceFolder}/../snes-asm-js/fixtures/external/ares/build/ares-runtime-manifest.json",
+      "emulator": "${workspaceFolder}/../snes-asm-js/fixtures/external/ares/build/desktop-ui/ares.app/Contents/MacOS/ares",
+      "runtimeDirectory": "${workspaceFolder}/../snes-asm-js/fixtures/external/ares/build",
+      "aresSystem": "Super Famicom",
+      "fastBoot": true,
+      "sourceProject": true,
+      "saveDirectory": "${workspaceFolder}/.uttori-local/saves"
+    }
+  ]
+}

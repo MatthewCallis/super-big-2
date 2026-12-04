@@ -1,0 +1,378 @@
+{
+  "format": "uttori-asm-snes-ram-map",
+  "schemaVersion": 1,
+  "variables": [
+    {
+      "name": "NmiFrameCounter",
+      "address": "$7E0200",
+      "size": 2,
+      "description": "Advances once per NMI. Its low bits drive phase-dependent updates."
+    },
+    {
+      "name": "NmiFrameAccumulator",
+      "address": "$7E0202",
+      "size": 2,
+      "description": "Advances by seven per NMI. The guarded OAM path can copy it to the PPU setup flag."
+    },
+    {
+      "name": "SceneFrameCounter",
+      "address": "$7E0204",
+      "size": 2,
+      "description": "Advances once per NMI. Scene code resets it before timed sequences."
+    },
+    {
+      "name": "TurnFrameCounter",
+      "address": "$7E0206",
+      "size": 2,
+      "description": "Advances once per NMI. Turn evaluation resets it before processing."
+    },
+    {
+      "name": "SuspendNmiDisplayServices",
+      "address": "$7E0208",
+      "size": 2,
+      "description": "Nonzero skips the NMI upload services when a caller is accessing VRAM."
+    },
+    {
+      "name": "Joypad1Sample",
+      "address": "$7E020A",
+      "size": 2,
+      "description": "Latest auto-read result from JOY1."
+    },
+    {
+      "name": "Joypad2Sample",
+      "address": "$7E020C",
+      "size": 2,
+      "description": "Latest auto-read result from JOY2."
+    },
+    {
+      "name": "Joypad1Held",
+      "address": "$7E0210",
+      "size": 2,
+      "description": "Cached controller 1 state from the most recent edge update."
+    },
+    {
+      "name": "Joypad1PressEdges",
+      "address": "$7E0212",
+      "size": 2,
+      "description": "Controller 1 buttons newly pressed on the last edge update."
+    },
+    {
+      "name": "Joypad2Held",
+      "address": "$7E0216",
+      "size": 2,
+      "description": "Cached controller 2 state from the most recent edge update."
+    },
+    {
+      "name": "Joypad2PressEdges",
+      "address": "$7E0218",
+      "size": 2,
+      "description": "Controller 2 buttons newly pressed on the last edge update."
+    },
+    {
+      "name": "StagedHdmaEnableMask",
+      "address": "$7E0268",
+      "size": 1,
+      "description": "Low byte used to hold the channel enable bits before a display update."
+    },
+    {
+      "name": "Bg1ScrollHdmaPhase",
+      "address": "$7E026A",
+      "size": 1,
+      "description": "Low six bits step through the BG1 horizontal scroll HDMA phases."
+    },
+    {
+      "name": "CardMapUpdatePending",
+      "address": "$7E0290",
+      "size": 2,
+      "description": "Set by the card map producer and cleared when NMI consumes the request."
+    },
+    {
+      "name": "CardMapPositionOffset",
+      "address": "$7E0292",
+      "size": 2,
+      "description": "Even byte index into the queued card map's VRAM destination words."
+    },
+    {
+      "name": "WorkRamInspectionOffset",
+      "address": "$7E0296",
+      "size": 2,
+      "description": "Byte offset selected by the inspection button chords. Moves in two-byte steps or larger jumps."
+    },
+    {
+      "name": "BonusBoardCleared",
+      "address": "$7E02CC",
+      "size": 2,
+      "description": "Set when every slot in a matching bonus is cleared. The post-hand path checks this flag before restarting."
+    },
+    {
+      "name": "ActiveSeatIndex",
+      "address": "$7E02D8",
+      "size": 2,
+      "description": "Zero-based seat number. The magic hand viewer also cycles this slot through seats zero to three."
+    },
+    {
+      "name": "StagedSceneTilesUploadPhase",
+      "address": "$7E030E",
+      "size": 2,
+      "description": "One and two request the two staged VRAM transfers. Zero leaves the uploader idle."
+    },
+    {
+      "name": "MapStripUploadPending",
+      "address": "$7E0310",
+      "size": 2,
+      "description": "Nonzero requests a $100-byte strip DMA to VRAM word $65A3."
+    },
+    {
+      "name": "QueuedCgramSourceWordAddress",
+      "address": "$7E0320",
+      "size": 2,
+      "description": "Bank-$00 byte address for the two-byte palette DMA source."
+    },
+    {
+      "name": "QueuedCgramColorIndex",
+      "address": "$7E0322",
+      "size": 2,
+      "description": "Low byte selects the destination CGRAM color."
+    },
+    {
+      "name": "CgramColorUploadPending",
+      "address": "$7E0324",
+      "size": 2,
+      "description": "Nonzero requests the single-color DMA and is cleared after the transfer."
+    },
+    {
+      "name": "PortraitAnimationEnabled",
+      "address": "$7E0328",
+      "size": 2,
+      "description": "Nonzero allows the NMI portrait timer to advance."
+    },
+    {
+      "name": "PortraitFrameUploadMask",
+      "address": "$7E032A",
+      "size": 2,
+      "description": "Low four bits request a frame upload for the four seats."
+    },
+    {
+      "name": "PortraitFrameSlotsBySeat",
+      "address": "$7E0332",
+      "size": 8,
+      "description": "Four words holding the next frame slot for each seat, in seat order."
+    },
+    {
+      "name": "PortraitScheduleOffsetsBySeat",
+      "address": "$7E033A",
+      "size": 8,
+      "description": "Four even offsets into the portrait frame schedule. Zero disables that seat."
+    },
+    {
+      "name": "LastPortraitFrameSlotsBySeat",
+      "address": "$7E0342",
+      "size": 8,
+      "description": "Four cached frame slots. A changed slot requests a portrait upload."
+    },
+    {
+      "name": "ExtraRuleFlags",
+      "address": "$7E0354",
+      "size": 2,
+      "description": "Bit zero selects the alternate metasprite table. Other bits gate candidate play types."
+    },
+    {
+      "name": "InspectionInputRepeatDelay",
+      "address": "$7E0356",
+      "size": 2,
+      "description": "Frame countdown used by the WRAM inspection button-chord handler."
+    },
+    {
+      "name": "MagicMenuChoice",
+      "address": "$7E0358",
+      "size": 2,
+      "description": "Zero-based magic menu selection. Input replays confirm all eight entries."
+    },
+    {
+      "name": "PlayerScoresBcd",
+      "address": "$7E0410",
+      "size": 8,
+      "description": "Four packed-BCD score words in seat order, beginning with the player."
+    },
+    {
+      "name": "FiveCardTableCheckWord",
+      "address": "$7E0CAA",
+      "size": 2,
+      "description": "WRAM table entry compared with $1009 during five-card selection."
+    },
+    {
+      "name": "OptionalPpuSetupFlag",
+      "address": "$7E0CB4",
+      "size": 2,
+      "description": "Nonzero selects the optional PPU setup path."
+    },
+    {
+      "name": "TableSetupCheckWord",
+      "address": "$7E0CE4",
+      "size": 2,
+      "description": "Combined table sum compared with $40D7 in the sprite-buffer routine."
+    },
+    {
+      "name": "StagedSpriteXPositions",
+      "address": "$7E1200",
+      "size": 256,
+      "description": "Sprite X words indexed by even slot offsets. The renderer copies the player slots before sorting."
+    },
+    {
+      "name": "StagedSpriteYPositions",
+      "address": "$7E1300",
+      "size": 256,
+      "description": "Sprite Y words indexed by even slot offsets. Coordinates can lie off screen."
+    },
+    {
+      "name": "StagedSpriteLayoutIds",
+      "address": "$7E1400",
+      "size": 256,
+      "description": "Metasprite IDs indexed by even slot offsets. ID zero suppresses the slot during rendering."
+    },
+    {
+      "name": "RemainingCardCountsBySeat",
+      "address": "$7E1760",
+      "size": 8,
+      "description": "Four word counters for nonzero cards remaining in each seat's hand."
+    },
+    {
+      "name": "RetainedTwoCountsBySeat",
+      "address": "$7E1768",
+      "size": 8,
+      "description": "Four word counts of retained twos. Penalty calculation can increment the selected seat's count."
+    },
+    {
+      "name": "SeatHandRecords",
+      "address": "$7E1780",
+      "size": 128,
+      "description": "Four $20-byte hand records in seat order. Each starts with thirteen card words."
+    },
+    {
+      "name": "ShadowSpriteSlotOrder",
+      "address": "$7E1800",
+      "size": 256,
+      "description": "128 even offsets into the sprite staging arrays, rearranged by Y sort."
+    },
+    {
+      "name": "ShadowSpriteSortKeys",
+      "address": "$7E1900",
+      "size": 256,
+      "description": "Words containing the low byte of anchor-adjusted Y for sprite sorting."
+    },
+    {
+      "name": "RenderSpriteXPositions",
+      "address": "$7E1A00",
+      "size": 256,
+      "description": "X origins read while expanding the sorted metasprite slots."
+    },
+    {
+      "name": "RenderSpriteYPositions",
+      "address": "$7E1B00",
+      "size": 256,
+      "description": "Y origins read while expanding the sorted metasprite slots."
+    },
+    {
+      "name": "RenderSpriteLayoutIds",
+      "address": "$7E1C00",
+      "size": 256,
+      "description": "Layout IDs read while expanding the sorted metasprite slots. Zero skips an entry."
+    },
+    {
+      "name": "ShadowOamLowTable",
+      "address": "$7E1D00",
+      "size": 512,
+      "description": "Four bytes per hardware sprite, copied to OAM during the upload."
+    },
+    {
+      "name": "ShadowOamHighTable",
+      "address": "$7E1F00",
+      "size": 32,
+      "description": "Packed groups of two high bits per hardware sprite. The DMA sends 32 bytes."
+    },
+    {
+      "name": "ShadowSpriteOrderOffset",
+      "address": "$7E1F80",
+      "size": 2,
+      "description": "Even offset into the array of sorted sprite slots."
+    },
+    {
+      "name": "MetaspriteObjectOffset",
+      "address": "$7E1F82",
+      "size": 2,
+      "description": "Byte offset of the next eight-byte object record after the two-byte Y anchor."
+    },
+    {
+      "name": "ShadowOamWriteOffset",
+      "address": "$7E1F84",
+      "size": 2,
+      "description": "Byte cursor in the 512-byte low OAM table. Each object advances it by four."
+    },
+    {
+      "name": "PackedOamXBit",
+      "address": "$7E1F86",
+      "size": 2,
+      "description": "Staged bit mask for the object's ninth X coordinate bit."
+    },
+    {
+      "name": "PackedOamSizeBit",
+      "address": "$7E1F88",
+      "size": 2,
+      "description": "Staged bit mask for the object's size selection."
+    },
+    {
+      "name": "PackedOamClearMask",
+      "address": "$7E1F8A",
+      "size": 2,
+      "description": "Mask that preserves all other sprites in the packed high OAM word."
+    },
+    {
+      "name": "MetaspriteObjectX",
+      "address": "$7E1F8C",
+      "size": 2,
+      "description": "Full X coordinate before its high bit is packed into OAM."
+    },
+    {
+      "name": "MetaspriteObjectSizeWord",
+      "address": "$7E1F8E",
+      "size": 2,
+      "description": "Bit zero selects the hardware sprite size."
+    },
+    {
+      "name": "MetaspriteOriginX",
+      "address": "$7E1F90",
+      "size": 2,
+      "description": "Cached X origin added to each object record's signed relative X."
+    },
+    {
+      "name": "MetaspriteOriginY",
+      "address": "$7E1F92",
+      "size": 2,
+      "description": "Cached Y origin added to each object record's relative Y."
+    },
+    {
+      "name": "ShadowOamUploadPending",
+      "address": "$7E1F94",
+      "size": 2,
+      "description": "Set after OAM has been rebuilt and cleared when the NMI DMA starts."
+    },
+    {
+      "name": "SpriteSortFirstSlotOffset",
+      "address": "$7E1F96",
+      "size": 2,
+      "description": "Even byte offset of the first sprite slot included in the anchor-Y sort."
+    },
+    {
+      "name": "SpriteSortLastSlotOffset",
+      "address": "$7E1F98",
+      "size": 2,
+      "description": "Even byte offset of the last sprite slot included in the anchor-Y sort."
+    },
+    {
+      "name": "SpriteSortEnabled",
+      "address": "$7E1F9A",
+      "size": 2,
+      "description": "Nonzero enables the anchor-Y sort."
+    }
+  ]
+}

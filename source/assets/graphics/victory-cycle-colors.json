@@ -1,0 +1,54 @@
+{
+  "kind": "snes-palette-bgr555",
+  "previewImage": "previews/victory-cycle-colors.png",
+  "colors": [
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 22,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 17,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 13,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 22,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 17,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 13,
+      "blue": 0,
+      "unusedHighBit": 0
+    }
+  ]
+}

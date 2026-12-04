@@ -1,0 +1,12 @@
+!/source/
+!/source/**
+!/.uttori/
+!/.uttori/**
+!/.vscode/
+!/.vscode/settings.json
+!/.vscode/tasks.json
+!/.vscode/launch.json
+.DS_Store
+.uttori-local/
+.uttori-asm/
+node_modules/

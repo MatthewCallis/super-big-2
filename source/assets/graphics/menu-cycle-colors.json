@@ -1,0 +1,90 @@
+{
+  "kind": "snes-palette-bgr555",
+  "previewImage": "previews/menu-cycle-colors.png",
+  "colors": [
+    {
+      "red": 31,
+      "green": 26,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 27,
+      "green": 20,
+      "blue": 1,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 24,
+      "green": 13,
+      "blue": 2,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 26,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 27,
+      "green": 20,
+      "blue": 1,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 24,
+      "green": 13,
+      "blue": 2,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 26,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 27,
+      "green": 20,
+      "blue": 1,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 24,
+      "green": 13,
+      "blue": 2,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 26,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 27,
+      "green": 20,
+      "blue": 1,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 24,
+      "green": 13,
+      "blue": 2,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 10,
+      "blue": 10,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    }
+  ]
+}

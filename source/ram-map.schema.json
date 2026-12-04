@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "format": {
+      "const": "uttori-asm-snes-ram-map"
+    },
+    "includeSourceInformation": {
+      "default": false,
+      "description": "Include source citations in generated definition comments. Descriptive notes are always included.",
+      "type": "boolean"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "source": {
+      "description": "Optional human-readable provenance.",
+      "type": "string"
+    },
+    "variables": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "address": {
+            "description": "Canonical WRAM CPU address, or an explicit SRAM CPU-window address when memory is sram. SRAM mirrors are not inferred.",
+            "oneOf": [
+              {
+                "maximum": 16777215,
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "pattern": "^(?:\\$|0x)[0-9A-Fa-f]{1,6}$",
+                "type": "string"
+              }
+            ]
+          },
+          "category": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "description": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "memory": {
+            "default": "wram",
+            "description": "SRAM requires a standard LoROM/HiROM cartridge window. Confirm the actual cartridge mapping and size separately.",
+            "enum": [
+              "wram",
+              "sram"
+            ]
+          },
+          "name": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_]*$",
+            "type": "string"
+          },
+          "notes": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "size": {
+            "maximum": 131072,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "sources": {
+            "description": "Provenance citations, shown only when includeSourceInformation is true.",
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "name",
+          "address",
+          "description"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "variables"
+  ],
+  "title": "Uttori ASM SNES RAM Map",
+  "type": "object"
+}

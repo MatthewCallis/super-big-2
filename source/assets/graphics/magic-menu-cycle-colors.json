@@ -1,0 +1,114 @@
+{
+  "kind": "snes-palette-bgr555",
+  "previewImage": "previews/magic-menu-cycle-colors.png",
+  "colors": [
+    {
+      "red": 30,
+      "green": 20,
+      "blue": 7,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 25,
+      "green": 13,
+      "blue": 5,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 28,
+      "green": 14,
+      "blue": 4,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 30,
+      "green": 20,
+      "blue": 7,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 25,
+      "green": 13,
+      "blue": 5,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 28,
+      "green": 14,
+      "blue": 4,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 30,
+      "green": 20,
+      "blue": 7,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 25,
+      "green": 13,
+      "blue": 5,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 28,
+      "green": 14,
+      "blue": 4,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 30,
+      "green": 20,
+      "blue": 7,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 25,
+      "green": 13,
+      "blue": 5,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 28,
+      "green": 14,
+      "blue": 4,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 30,
+      "green": 20,
+      "blue": 7,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 25,
+      "green": 13,
+      "blue": 5,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 28,
+      "green": 14,
+      "blue": 4,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 30,
+      "green": 20,
+      "blue": 7,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 25,
+      "green": 13,
+      "blue": 5,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 28,
+      "green": 14,
+      "blue": 4,
+      "unusedHighBit": 0
+    }
+  ]
+}

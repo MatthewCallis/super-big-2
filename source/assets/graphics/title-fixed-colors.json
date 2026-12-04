@@ -1,0 +1,402 @@
+{
+  "kind": "snes-palette-bgr555",
+  "previewImage": "previews/title-fixed-colors.png",
+  "colors": [
+    {
+      "red": 16,
+      "green": 2,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 4,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 17,
+      "green": 26,
+      "blue": 22,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 17,
+      "green": 26,
+      "blue": 22,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 17,
+      "green": 26,
+      "blue": 22,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 20,
+      "green": 0,
+      "blue": 0,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 17,
+      "green": 26,
+      "blue": 22,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    }
+  ]
+}
